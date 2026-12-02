@@ -25,4 +25,3 @@ Busco minha primeira oportunidade como **Estagiária ou Júnior em QA / Testes d
 - 🌐 **Portfólio:** [calopsitaaaa.github.io](https://calopsitaaaa.github.io)
 - 💼 **LinkedIn:** *(https://www.linkedin.com/in/geovana-beatriz-gih4444)*
 - 📧 **E-mail:** *(geovanaest4@gmail.com)*
--
